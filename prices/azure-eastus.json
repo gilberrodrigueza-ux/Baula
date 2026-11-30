@@ -2,7 +2,7 @@
   "provider": "azure",
   "region": "eastus",
   "currency": "USD",
-  "fetched": "2026-11-23T07:01:20+00:00",
+  "fetched": "2026-11-30T17:39:38+00:00",
   "source": "https://prices.azure.com/api/retail/prices",
   "sample": false,
   "hours_per_month": 730,
